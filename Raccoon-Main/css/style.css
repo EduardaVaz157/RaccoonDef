@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f7f7f7;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo img{
+    max-width: 200px;
+}
+
+.navbar nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: #444;
+  font-size: 0.95rem;
+  position: relative;
+}
+
+.navbar nav a:hover,
+.navbar nav a:focus {
+  border-bottom: 1px solid black;
+}
+
+.papagaio {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.papagaio h1 {
+  font-size: 2rem;
+  letter-spacing: 3px;
+  margin-bottom: 1rem;
+}
+
+.produtos {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: #444;
+  letter-spacing: 1px;
+}
+
+.boxmae {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 0 2rem;
+}
+
+.item {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.item img {
+  max-width: 200px;
+  margin-bottom: 1rem;
+}
+
+.item h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.item p {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.item span {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.item button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.item button:hover {
+  opacity: 0.8;
+}
+
+footer {
+  background: #111;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-col h4 {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.footer-col p,
+.footer-col a {
+  font-size: 0.9rem;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.social a {
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+ 

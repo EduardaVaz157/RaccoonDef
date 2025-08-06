@@ -1,0 +1,57 @@
+.produto-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+    }
+
+    .produto-img {
+      flex: 1 1 300px;
+      max-width: 400px;
+    }
+
+    .produto-img img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .produto-info {
+      flex: 1 1 300px;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .produto-info h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    .produto-info p {
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .produto-info span {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .produto-info button {
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 6px;
+      width: fit-content;
+    }
+
+    .produto-info button:hover {
+      opacity: 0.8;
+    }
